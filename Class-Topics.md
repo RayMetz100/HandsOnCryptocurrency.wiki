@@ -1,5 +1,5 @@
 ## Beginner
-- [[Classes/Cryptocurrency Buyer]]
+- [[/Class Topics/Cryptocurrency Buyer]]
 - Crypto Seller - practice selling for USD
 - Crypto security, passwords, and wallets
 - Sending and receiving crypto with others
