@@ -1,15 +1,15 @@
 ## Beginner
 - Cryptocurrency Buyer
--Crypto Seller - practice selling for USD
--Crypto security, passwords, and wallets
--Sending and receiving crypto with others
+- Crypto Seller - practice selling for USD
+- Crypto security, passwords, and wallets
+- Sending and receiving crypto with others
 ## Intermediate
--Crypto Saver - choosing a ratio vs. non-crypto saving, long term. risk
--Reducing Debt - paying off debt is a great investment
--Crypto Trading - exchanging coins for different coins online
--Crypto coin allocation - like choosing which stocks to own
--Crypto Spender - practice buying something with the coins.
--Teaching cryptocurrency to others
+- Crypto Saver - choosing a ratio vs. non-crypto saving, long term. risk
+- Reducing Debt - paying off debt is a great investment
+- Crypto Trading - exchanging coins for different coins online
+- Crypto coin allocation - like choosing which stocks to own
+- Crypto Spender - practice buying something with the coins.
+- Teaching cryptocurrency to others
 ## Advanced
 - Contracts and Multi-Sig Wallets
 - Mining, Staking, Proof of Work, Proof of Stake
