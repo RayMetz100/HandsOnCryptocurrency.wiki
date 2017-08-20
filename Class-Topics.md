@@ -13,7 +13,7 @@
 ## Advanced
 - Contracts and Multi-Sig Wallets
 - Mining, Staking, Proof of Work, Proof of Stake
-- Crypto ICOs - bid on new coins before they are minted. startup investing
+- Crypto ICOs - buy new coins before they are minted. startup investing
 - Conservative crypto speculator and researcher
 - Taxes and Recordkeeping
 - Crypto life planning, wills, sharing with your family
