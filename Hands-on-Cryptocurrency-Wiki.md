@@ -1,3 +1,3 @@
 Welcome to the HandsOnCryptocurrency wiki!
 
-[[Classes]]
+[[Class Topics]]
