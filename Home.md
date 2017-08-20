@@ -1,3 +1,7 @@
-Welcome to the HandsOnCryptocurrency wiki!
+Welcome to the **Hands On Cryptocurrency** wiki!
 
-[[Class Topics]]
+## Content
+- [[Class Topics]]
+
+### Rough Ideas
+- [[Blockchain game]]
