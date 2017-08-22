@@ -7,7 +7,8 @@
 For most people buying on their own means opening and account at an exchange of your choice. It typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between. We will discuss researching large, reputable, quality, and legal exchanges that we can trust. We'll also try buying a tiny amount at first to test the waters.
 
 ### Bitcoin ATMs
-- 4 near Seattle. Seattle Westlake and Southcenter malls, Kirkland Chevron and Lynnwood 76 gas stations.  40 in Vancouver BC, Portland 104 ATMs in Los Angeles
+- High fees, Scans your ID and takes your photo.
+- 5 near Seattle. Seattle Westlake and Southcenter malls, Kent, Kirkland Chevron and Lynnwood 76 gas stations.  40 in Vancouver BC, Portland 104 ATMs in Los Angeles
 - https://coinatmradar.com
 
 ### Person to Person
