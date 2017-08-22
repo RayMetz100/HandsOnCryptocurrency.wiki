@@ -4,7 +4,7 @@
 - You are purchasing cryptocurrency on your own outside of class without further help.
 
 ### Exchanges
-- For most people buying on their own means opening and account at an exchange of your choice.
+For most people buying on their own means opening and account at an exchange of your choice.
 - Low fees
 - Typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between. 
 - Discuss researching large, reputable, quality, and legal exchanges that we can trust.
