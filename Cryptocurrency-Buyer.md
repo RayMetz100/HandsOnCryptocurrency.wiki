@@ -12,3 +12,4 @@ For most people buying on their own means opening and account at an exchange of 
 
 ### Person to Person
 We'll also talk about how we might buy without using an exchange or ATM. To do that on your own may involve a chat room contact, meeting a stranger with cash or having a friend willing to sell. I've never bought that way, but I think its a good topic for discussion.
+- https://cointelegraph.com/news/9-ways-to-buy-bitcoin-without-a-bank-account
