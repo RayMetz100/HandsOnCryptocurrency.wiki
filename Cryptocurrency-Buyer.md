@@ -4,7 +4,11 @@
 - You are purchasing cryptocurrency on your own outside of class without further help.
 
 ### Exchanges
-For most people buying on their own means opening and account at an exchange of your choice. It typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between. We will discuss researching large, reputable, quality, and legal exchanges that we can trust. We'll also try buying a tiny amount at first to test the waters.
+- For most people buying on their own means opening and account at an exchange of your choice.
+- Low fees
+- Typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between. 
+- Discuss researching large, reputable, quality, and legal exchanges that we can trust.
+- In the meeting we'll try buying a tiny amount to test the waters.
 
 ### Bitcoin ATMs
 - High fees, Scans your ID and takes your photo.
