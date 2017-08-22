@@ -1,5 +1,7 @@
 Welcome to the **Hands On Cryptocurrency** wiki!
 
+- In Scope: Public info that may be useful to anyone hosting their own class or meetup.
+- Out of Scope: Personal information about Ray or Ray's individual classes and meetups.
 ## Content
 - [[Class Topics]]
 
