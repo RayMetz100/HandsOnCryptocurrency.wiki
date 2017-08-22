@@ -4,15 +4,16 @@
 - You are purchasing cryptocurrency on your own outside of class without further help.
 
 ### Exchanges
-For most people buying on their own means opening and account at an exchange of your choice.
-- Low fees
-- Typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between. 
+For most people buying on their own means opening and account at a website exchange of their choice.
+- Typically requires using real name, linking to bank or debit card, uploading scans of your state id or passport, and a 0 to 10 day waiting period.
+- Fees and Limits. You can buy as little as $1 with a $1 fee, $100+ with a 3% fee, or anything in between.
 - Discuss researching large, reputable, quality, and legal exchanges that we can trust.
-- In the meeting we'll try buying a tiny amount to test the waters.
+- In the meeting we'll try buying $1 to $20 worth or submitting our applications.
 
 ### Bitcoin ATMs
-- High fees, Scans your ID and takes your photo.
-- 5 near Seattle. Seattle Westlake and Southcenter malls, Kent, Kirkland Chevron and Lynnwood 76 gas stations.  40 in Vancouver BC, Portland 104 ATMs in Los Angeles
+- High fees.  Up to 30% differential between buy and sell prices.
+- Most ATMs scan your ID and take your photo.
+- 5 near Seattle. Seattle Westlake and Southcenter malls, Kent, Kirkland Chevron and Lynnwood 76 gas stations.  40 in Vancouver BC, Portland, 104 ATMs in Los Angeles
 - https://coinatmradar.com
 
 ### Person to Person
