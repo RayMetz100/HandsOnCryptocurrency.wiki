@@ -11,8 +11,8 @@
 - https://www.federalreserve.gov/faqs/currency_12773.htm
 - https://www.federalreserve.gov/paymentsystems/coin_data.htm
 	2009	888	
-	2010	942	6.0%
-	2011	1,035	9.8%
+    2010	942	6.0%
+    2011	1,035	9.8%
 	2012	1,127	9.0%
 	2013	1,198	6.3%
 	2014	1,299	8.4%
