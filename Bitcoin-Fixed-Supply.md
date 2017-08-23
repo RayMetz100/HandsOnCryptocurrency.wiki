@@ -1,0 +1,21 @@
+##Bitcoin supply
+- https://coinmarketcap.com/historical/
+ 8/25/2013	11,602,912	
+ 8/24/2014	13,180,775	13.6%
+ 8/23/2015	14,528,072	10.2%
+ 8/21/2016	15,823,795	8.9%
+ 8/23/2017	16,521,912	4.4%
+ avg per year		1.2%
+ 1/1/2140	21,000,000	27.1%
+## US Dollar Supply
+- https://www.federalreserve.gov/faqs/currency_12773.htm
+- https://www.federalreserve.gov/paymentsystems/coin_data.htm
+ 2009	888	
+ 2010	942	6.0%
+ 2011	1,035	9.8%
+ 2012	1,127	9.0%
+ 2013	1,198	6.3%
+ 2014	1,299	8.4%
+ 2015	1,380	6.2%
+ 2016	1,463	6.0%
+ 2017	1,560	6.6%
