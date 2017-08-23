@@ -1,6 +1,6 @@
 The class format is drop-in, with new and old students mixed together.  Take 5 minutes at the beginning of class to describe one aspect of Bitcoin to new attendees.
 - Public and free.  Anyone can download, run, or copy it.  Not owned by anyone, but it has primary supporters and users.
-- Fixed supply
+- [[Fixed supply]]
 - Electronic communication, like email
 - A database
 - Has no value or price.  We give it value.
