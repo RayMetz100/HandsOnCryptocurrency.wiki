@@ -1,6 +1,7 @@
-##Bitcoin supply
+## Bitcoin supply
 - https://coinmarketcap.com/historical/
 ```
+             Total Bitcoins
 8/25/2013    11,602,912
 8/24/2014    13,180,775 13.6%
 8/23/2015    14,528,072 10.2%
@@ -13,6 +14,7 @@ avg per year             1.2%
 - https://www.federalreserve.gov/faqs/currency_12773.htm
 - https://www.federalreserve.gov/paymentsystems/coin_data.htm
 ```
+      Billion$
 2009    888
 2010    942  6.0%
 2011  1,035  9.8%
