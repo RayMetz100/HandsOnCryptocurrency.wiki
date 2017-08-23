@@ -4,6 +4,7 @@ Welcome to the **Hands On Cryptocurrency** wiki!
 - **Out of Scope**: Personal information about Ray or Ray's individual classes and meetups.
 ## Content
 - [[Class Topics]]
+- [[What is Bitcoin]]?
 
 ### Rough Ideas
 - [[Blockchain game]]
