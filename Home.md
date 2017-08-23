@@ -6,5 +6,8 @@ Welcome to the **Hands On Cryptocurrency** wiki!
 - [[Class Topics]]
 - [[What is Bitcoin]]?
 
+## Schedule
+- Weekly.  roughly two beginner sessions each month, one intermediate, and one advanced session.
+
 ### Rough Ideas
 - [[Blockchain game]]
