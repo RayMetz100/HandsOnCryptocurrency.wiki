@@ -1,0 +1,2 @@
+- Map and count of Bitcoin Nodes worldwide https://bitnodes.21.co/
+- Cost to run a node https://news.bitcoin.com/cost-full-bitcoin-node/
