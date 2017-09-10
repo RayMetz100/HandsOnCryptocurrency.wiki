@@ -1,3 +1,4 @@
+- Wikipedia top companies https://en.wikipedia.org/wiki/List_of_public_corporations_by_market_capitalization
 - S&P500 now https://www.slickcharts.com/sp500
 - S&P500 history http://etfdb.com/history-of-the-s-and-p-500/
 - Fortune 500 history http://archive.fortune.com/magazines/fortune/fortune500_archive/full/2005/
