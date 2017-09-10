@@ -1,3 +1,3 @@
-- https://www.slickcharts.com/sp500
-- S&P500 http://etfdb.com/history-of-the-s-and-p-500/
-- Fortune 500 http://archive.fortune.com/magazines/fortune/fortune500_archive/full/2005/
+- S&P500 now https://www.slickcharts.com/sp500
+- S&P500 history http://etfdb.com/history-of-the-s-and-p-500/
+- Fortune 500 history http://archive.fortune.com/magazines/fortune/fortune500_archive/full/2005/
